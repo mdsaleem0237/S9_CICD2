@@ -1,0 +1,120 @@
+/* Page Styling */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Top Buttons */
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+/* Open Buttons Style */
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Overlay (Blur background effect) */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(6px);
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Modal Box */
+.modal {
+  background: white;
+  padding: 30px;
+  width: 320px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  animation: slideUp 0.3s ease-in-out;
+}
+
+/* Modal Heading */
+.modal h2 {
+  margin-bottom: 20px;
+  color: #1e3c72;
+}
+
+/* Input Styling */
+.modal input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.modal input:focus {
+  border-color: #2a5298;
+  box-shadow: 0 0 8px rgba(42, 82, 152, 0.3);
+}
+
+/* Action Buttons */
+.actions {
+  margin-top: 15px;
+}
+
+.actions button {
+  margin: 5px;
+}
+
+/* Cancel Button */
+.actions button:first-child {
+  background-color: #ff4d4d;
+  color: white;
+}
+
+.actions button:first-child:hover {
+  background-color: #e60000;
+}
+
+/* Submit Button */
+.actions button:last-child {
+  background-color: #2a5298;
+  color: white;
+}
+
+.actions button:last-child:hover {
+  background-color: #1e3c72;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
